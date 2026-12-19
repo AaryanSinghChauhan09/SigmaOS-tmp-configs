@@ -1,6 +1,6 @@
 ---
 name: sigmaos-tmp-configs-maintenance
-description: Maintain SigmaOS-tmp-configs (system): TMP configs component for SigmaOS
+description: "Maintain SigmaOS-tmp-configs (system): TMP configs component for SigmaOS"
 ---
 
 # SigmaOS-tmp-configs Maintenance & Parity Skill
