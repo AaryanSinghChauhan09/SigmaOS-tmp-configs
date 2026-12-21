@@ -7,7 +7,7 @@ description = "tmp-configs — systemd-tmpfiles.d rule model and /tmp aging,"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-tmp-configs"]
 depends_on = ["SigmaOS-system"]
 
 [maturity]
