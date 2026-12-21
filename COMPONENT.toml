@@ -3,7 +3,7 @@ name = "SigmaOS-tmp-configs"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "TMP configs component for SigmaOS"
+description = "tmp-configs — systemd-tmpfiles.d rule model and /tmp aging,"
 upstream = []
 
 [contract]
