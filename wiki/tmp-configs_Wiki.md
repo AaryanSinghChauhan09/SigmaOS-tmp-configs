@@ -4,7 +4,7 @@ tmp-configs — systemd-tmpfiles.d rule model and /tmp aging,
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-tmp-configs`
 - **Depends on:** SigmaOS-system
 - **Maturity:** Implemented
 - **Language:** rust
