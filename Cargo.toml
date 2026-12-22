@@ -3,7 +3,7 @@ name = "SigmaOS-tmp-configs"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS tmp-configs component - backend dispatch"
+description = "tmp-configs — systemd-tmpfiles.d rule model and /tmp aging,"
 
 [lib]
 name = "tmp_configs"
