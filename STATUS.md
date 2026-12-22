@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** TMP configs component for SigmaOS
+- **Description:** tmp-configs — systemd-tmpfiles.d rule model and /tmp aging,
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-tmp-configs` · Version `0.1.0` · Kind `common_lib` · Category `Developer Tools`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

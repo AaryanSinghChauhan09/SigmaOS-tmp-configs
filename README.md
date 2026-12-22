@@ -1,6 +1,6 @@
 # SigmaOS-tmp-configs
 
-- **Description:** TMP configs component for SigmaOS
+- **Description:** tmp-configs — systemd-tmpfiles.d rule model and /tmp aging,
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~327 non-empty LOC
 - **Tests:** `tests/` present
