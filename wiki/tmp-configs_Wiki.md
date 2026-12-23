@@ -1,6 +1,6 @@
 # SigmaOS-tmp-configs Component Wiki
 
-tmp-configs — systemd-tmpfiles.d rule model and /tmp aging,
+Systemd-tmpfiles.d rule model and /tmp aging,
 
 ## Component contract
 

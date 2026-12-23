@@ -4,7 +4,7 @@ TMP configs component for SigmaOS
 
 ## Overview
 
-`SigmaOS-tmp-configs` — tmp-configs — systemd-tmpfiles.d rule model and /tmp aging,. It follows the fleet-wide
+`SigmaOS-tmp-configs` — Systemd-tmpfiles.d rule model and /tmp aging,. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
